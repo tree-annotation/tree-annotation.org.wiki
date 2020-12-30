@@ -2,7 +2,7 @@
 
 ## 2020-12-31
 
-Planned monthly updates for 2021. @trumanaoz will now be overseeing the project.
+Planned monthly updates for 2021. [@trumanaoz](https://github.com/trumanaoz) will now be overseeing the project.
 
 ## 2020-07-28
 
