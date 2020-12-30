@@ -1,5 +1,9 @@
 # Changes
 
+## 2020-12-31
+
+Planned monthly updates for 2021. @trumanaoz will now be overseeing the project.
+
 ## 2020-07-28
 
 A cosmetic change: the O in TAO now stands for Operator rather than Object. 
