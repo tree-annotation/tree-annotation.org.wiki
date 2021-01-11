@@ -1,5 +1,9 @@
 # Changes
 
+## 2021-01-11
+
+Streamlined the website, did some minor edits, repeated the TAO-D comparison without syntax highlighting for clarity.
+
 ## 2020-12-31
 
 Planned monthly updates for 2021. [@trumanaoz](https://github.com/trumanaoz) will now be overseeing the project.
