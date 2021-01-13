@@ -1,5 +1,9 @@
 # Changes
 
+## 2021-01-13
+
+Added the Vision section. Describes the general idea behind TAO and possible benefits.
+
 ## 2021-01-11
 
 Streamlined the website, did some minor edits, repeated the TAO-D comparison without syntax highlighting for clarity.
